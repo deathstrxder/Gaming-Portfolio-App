@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T12:54:34.963Z",
+  "generatedAt": "2026-12-11T08:51:56.490Z",
   "providers": {
     "youtube": {
       "ok": true,
       "stale": false,
-      "fetchedAt": "2026-12-10T12:54:34.963Z",
+      "fetchedAt": "2026-12-11T08:51:56.490Z",
       "data": {
         "subscribers": 15,
         "subscribersAreRounded": false,
